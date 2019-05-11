@@ -2,7 +2,9 @@ Welcome to the CrazyPizzaGUI wiki!
 
 1. Go to the main page.
 
-2. Clink on "Get started" and create an account.
+2A. Click on "Get started" and create an account.
+
+2B. If you already have an account, click on "Log in" to enter your email and password.
 
 3. You will be redirected to your shopping cart. For now it's empty.
 
