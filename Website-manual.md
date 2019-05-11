@@ -1,16 +1,25 @@
 Welcome to the CrazyPizzaGUI wiki!
 
 1. Go to the main page.
+![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/1_CrazyPizza_index_GET.png?raw=true)
 
 2A. Click on "Get started" and create an account.
+![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/2_CrazyPizza_Users_POST_create_an_account.png?raw=true)
 
 2B. If you already have an account, click on "Log in" to enter your email and password.
+![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/2B_CrazyPizza_Tokens_POST_log_in.png?raw=true)
 
 3. You will be redirected to your shopping cart. For now it's empty.
+![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/3_CrazyPizza_ShoppingCart_GET_noOrderes.png?raw=true)
 
-4. Create the first order by clicking "Create order". Choose whichever pizza you like from dropdown and choose the amount (1-10). Submit by hitting "Create".
+4A. Create the first order by clicking "Create order". Choose whichever pizza you like from dropdown and choose the amount (1-10). Submit by hitting "Create".
+![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/4_CrazyPizza_ShoppingCart_POST_create_an_order.png?raw=true)
+
+4B. You can create up to 5 orders.
+
 
 6. You will be redirected to your shopping cart. You can now edit the order with "Edit/Delete" button.
+![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/5_CrazyPizza_ShoppingCart_GET_one_order.png?raw=true)
 
 7. You can modify the amount and the pizza type and submit your changes with "Save changes". To delete the order click "Delete".
 
