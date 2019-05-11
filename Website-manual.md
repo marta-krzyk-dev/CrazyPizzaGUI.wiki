@@ -34,8 +34,8 @@ Welcome to the CrazyPizzaGUI wiki!
 You can change your first and last name, address and password. When ready, click "Save changes".
 ![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/11_CrazyPizza_Users_PUT_modify_account.png?raw=true)
 
-13. To delete the account forever click "Delete". This action cannot be undone.
+13. To delete the account forever click "Delete account". This action cannot be undone.
 ![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/12_CrazyPizza_Users_DELETE_delete_account.png?raw=true)
 
-14. To log out, choose "Log out" from the menu in the upper right corner.
+14. To log out, choose "Logout" from the menu in the upper right corner.
 ![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/14_CrazyPizza_Tokens_DELETE_log_out.png?raw=true)
