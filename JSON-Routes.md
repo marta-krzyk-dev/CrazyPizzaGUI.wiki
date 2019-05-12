@@ -27,13 +27,13 @@
 |Method|Header|Query params|Payload|Desc|
 |------|---------------|----------------|----------------|----------------|
 |`GET`   |`token`\*|||Get order data.|
-|`PUT`   |`token`\* ||orderId*, at least one of: (pizzaId,amount)|Modify an order.|
-|`POST`   |`token`\* ||pizza object, eg. {"id":1,"amount":2} or {"id":1}|Save an order to the shopping cart. `amount` field in the item is optional. If not supplied, it's set to 1.|
+|`PUT`   |`token`\* ||`orderId`\*, at least one of: (`pizzaId`,`amount`)*|Modify an order.|
+|`POST`   |`token`\* ||pizza object, eg. `{"id":1,"amount":2}` or `{"id":1}`|Save an order to the shopping cart. `amount` field in the item is optional. If not supplied, it's set to 1.|
 |`DELETE`|`token`\* |`orderid`\*||Delete an order from user's shopping cart.|
 
 ## PURCHASE
 |Method|Header|Query params|Payload|Desc|
 |------|---------------|----------------|----------------|----------------|
-|`POST`  |`token`*, `orderId`|| Pay for the order. If the payment is successful, a receipt is emailed.|
+|`POST`  |`token`*, `orderId`||| Pay for the order. If the payment is successful, a receipt is emailed.|
 
 *Required
