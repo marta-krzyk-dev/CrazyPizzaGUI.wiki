@@ -1,4 +1,6 @@
-Welcome to the CrazyPizzaGUI wiki!
+# Welcome to the CrazyPizzaGUI wiki!
+
+## Basic usage scenario
 
 1. Go to the main page.
 ![](https://github.com/marta-krzyk-dev/CrazyPizzaGUI/blob/master/PrintScreens/1_CrazyPizza_index_GET.png?raw=true)
